@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso Restringido</title>
+    <style>
+        /* Estilos CSS para el diseño */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex; /* Habilita Flexbox */
+            flex-direction: column; /* Organiza los elementos verticalmente */
+            justify-content: center; /* Centra el contenido verticalmente */
+            align-items: center; /* Centra el contenido horizontalmente */
+            min-height: 100vh; /* Asegura que ocupe toda la altura de la ventana */
+            margin: 0;
+            background-color: #f0f0f0; /* Fondo gris claro */
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 90%;
+            width: 500px;
+        }
+
+        h1 {
+            color: #d9534f; /* Color rojo para el título */
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        p {
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+
+        .meme-image {
+            max-width: 100%; /* Asegura que la imagen sea responsiva */
+            height: auto;
+            border: 3px solid #ccc;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡ACCESO DENEGADO!</h1>
+        <p>Esta dirección web ha sido **restringida** por el administrador de la red.</p>
+        <p>Si cree que esto es un error, por favor, contacte con el administrador de la red doméstica.</p>
+
+        <img 
+            class="meme-image" 
+            src="https://cdn.memegenerator.es/imagenes/memes/full/13/2/13023848.jpg" 
+            alt="Meme de hombre mirando a la cámara"
+        >
+    </div>
+</body>
+</html>
